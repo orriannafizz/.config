@@ -1,0 +1,15 @@
+layouts:
+  - tall
+  - wide
+  - floating
+
+mod:
+  - alt
+
+keybinds:
+  mod+return: open-terminal
+  mod+j: focus-next
+  mod+k: focus-prev
+  mod+shift+j: swap-next
+  mod+shift+k: swap-prev
+  mod+space: cycle-layout
